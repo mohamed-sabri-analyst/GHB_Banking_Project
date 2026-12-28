@@ -18,22 +18,22 @@ A Power BI project covering loan quality, IFRS 9 staging, AML alerts, retail ope
 ## Dashboard pages
 
 ### Executive Overview
-![Executive Overview](screenshots/Executive%20Overview.png)
+![Executive Overview](Executive%20Overview.png)
 
 ### Credit Risk
-![Credit Risk](screenshots/Credit%20Risk.png)
+![Credit Risk](Credit%20Risk.png)
 
 ### Compliance
-![Compliance](screenshots/Compliance.png)
+![Compliance](Compliance.png)
 
 ### Retail Operations
-![Retail Ops](screenshots/Retail%20Ops.png)
+![Retail Ops](Retail%20Ops.png)
 
 ### Branch P&L
-![Branch P&L](screenshots/Branch%20P%26L.png)
+![Branch P&L](Branch%20P%26L.png)
 
 ### Investments
-![Investments](screenshots/Investments.png)
+![Investments](Investments.png)
 
 ## DAX
 
